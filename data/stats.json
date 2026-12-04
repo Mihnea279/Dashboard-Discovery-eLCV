@@ -1,5 +1,5 @@
 {
-  "generat_la": "2026-12-03T07:07:55+00:00",
+  "generat_la": "2026-12-04T07:03:06+00:00",
   "agenti": {
     "discovery_b2b": {
       "total_leaduri_in_grup": 1084,
@@ -8,115 +8,108 @@
         "autor": "Claude (audit uman)"
       },
       "ultima_rulare": {
-        "data_rulare": "2026-12-03T07:05:47+00:00",
-        "total_lead_uri": "9",
-        "finalizate": "9",
+        "data_rulare": "2026-12-04T07:00:28+00:00",
+        "total_lead_uri": "0",
+        "finalizate": "0",
         "erori": "0",
         "in_asteptare": "0"
       },
       "ferestre": {
         "24h": {
-          "numar_leaduri_noi": 11,
-          "scor_mediu": 17.6,
+          "numar_leaduri_noi": 1,
+          "scor_mediu": 10.0,
           "timp_mediu_procesare_minute": 0.6,
           "dupa_status": {
-            "Necontactat": 9,
-            "În prospectare": 1,
-            "Prezentare produs": 1
+            "În prospectare": 1
           },
-          "necontactate_procent_schimbare_vs_perioada_anterioara": 14.3,
-          "necontactate_curent": 8,
-          "necontactate_anterior": 7,
-          "cui_negasite": 3,
-          "cui_verificate_total": 9,
-          "cui_negasite_procent": 33.3,
+          "necontactate_procent_schimbare_vs_perioada_anterioara": -100.0,
+          "necontactate_curent": 0,
+          "necontactate_anterior": 3,
+          "cui_negasite": 0,
+          "cui_verificate_total": 0,
+          "cui_negasite_procent": null,
           "recomandari_cu_erori": 0,
           "recomandari_analizate_total": 0,
           "recomandari_cu_erori_procent": null,
-          "recomandari_dupa_tip_vehicul": {
-            "Farizon V7E 67kWh": 4,
-            "Farizon SV (Supervan)": 3,
-            "Farizon V7E 50kWh": 2
-          }
+          "recomandari_dupa_tip_vehicul": {}
         },
         "saptamana": {
-          "numar_leaduri_noi": 48,
-          "scor_mediu": 14.1,
+          "numar_leaduri_noi": 43,
+          "scor_mediu": 14.2,
           "timp_mediu_procesare_minute": 0.6,
           "dupa_status": {
-            "Necontactat": 31,
-            "În prospectare": 12,
-            "Prezentare produs": 3,
-            "Zero Value": 2
+            "În prospectare": 11,
+            "Zero Value": 4,
+            "Necontactat": 13,
+            "Prezentare produs": 15
           },
-          "necontactate_procent_schimbare_vs_perioada_anterioara": 383.3,
-          "necontactate_curent": 29,
-          "necontactate_anterior": 6,
-          "cui_negasite": 11,
-          "cui_verificate_total": 43,
-          "cui_negasite_procent": 25.6,
+          "necontactate_procent_schimbare_vs_perioada_anterioara": 37.5,
+          "necontactate_curent": 11,
+          "necontactate_anterior": 8,
+          "cui_negasite": 9,
+          "cui_verificate_total": 36,
+          "cui_negasite_procent": 25.0,
           "recomandari_cu_erori": 0,
           "recomandari_analizate_total": 0,
           "recomandari_cu_erori_procent": null,
           "recomandari_dupa_tip_vehicul": {
-            "Farizon V7E 50kWh": 20,
-            "Farizon V7E 67kWh": 15,
-            "Farizon SV (Supervan)": 7
+            "Farizon V7E 50kWh": 16,
+            "Farizon V7E 67kWh": 13,
+            "Farizon SV (Supervan)": 6
           }
         },
         "luna": {
           "numar_leaduri_noi": 243,
-          "scor_mediu": 14.8,
+          "scor_mediu": 14.7,
           "timp_mediu_procesare_minute": 0.6,
           "dupa_status": {
-            "Necontactat": 38,
             "În prospectare": 55,
-            "Prezentare produs": 93,
-            "Zero Value": 56,
-            "În negociere": 1
+            "Zero Value": 60,
+            "Necontactat": 23,
+            "Prezentare produs": 105
           },
           "necontactate_procent_schimbare_vs_perioada_anterioara": null,
-          "necontactate_curent": 35,
+          "necontactate_curent": 19,
           "necontactate_anterior": 0,
-          "cui_negasite": 25,
-          "cui_verificate_total": 173,
-          "cui_negasite_procent": 14.5,
+          "cui_negasite": 24,
+          "cui_verificate_total": 169,
+          "cui_negasite_procent": 14.2,
           "recomandari_cu_erori": 0,
           "recomandari_analizate_total": 0,
           "recomandari_cu_erori_procent": null,
           "recomandari_dupa_tip_vehicul": {
-            "Farizon SV (Supervan)": 19,
-            "Farizon V7E 50kWh": 84,
-            "Farizon V7E 67kWh": 66
+            "Farizon V7E 50kWh": 82,
+            "Farizon SV (Supervan)": 18,
+            "Farizon V7E 67kWh": 65
           }
         },
         "an": {
           "numar_leaduri_noi": 1082,
-          "scor_mediu": 16.7,
+          "scor_mediu": 16.6,
           "timp_mediu_procesare_minute": 0.5,
           "dupa_status": {
-            "Necontactat": 43,
             "În prospectare": 150,
-            "Prezentare produs": 150,
-            "Zero Value": 694,
-            "În negociere": 15,
+            "Zero Value": 698,
+            "Necontactat": 28,
+            "Prezentare produs": 162,
+            "În negociere": 14,
             "Contractat": 5,
             "Livrat": 18,
             "Vânzare pierdută": 7
           },
           "necontactate_procent_schimbare_vs_perioada_anterioara": null,
-          "necontactate_curent": 35,
+          "necontactate_curent": 19,
           "necontactate_anterior": 0,
-          "cui_negasite": 42,
-          "cui_verificate_total": 219,
-          "cui_negasite_procent": 19.2,
+          "cui_negasite": 41,
+          "cui_verificate_total": 215,
+          "cui_negasite_procent": 19.1,
           "recomandari_cu_erori": 3,
           "recomandari_analizate_total": 44,
           "recomandari_cu_erori_procent": 6.8,
           "recomandari_dupa_tip_vehicul": {
-            "Farizon SV (Supervan)": 21,
-            "Farizon V7E 50kWh": 86,
-            "Farizon V7E 67kWh": 78
+            "Farizon V7E 50kWh": 84,
+            "Farizon V7E 67kWh": 77,
+            "Farizon SV (Supervan)": 20
           }
         }
       }
